@@ -1,0 +1,22 @@
+[Unit]
+Description=Demo CCTV Authenticated Stream Gateway
+After=network.target go2rtc.service
+
+[Service]
+Type=simple
+User=cctv-auth
+Group=cctv-auth
+WorkingDirectory=/opt/vms-gateway
+ExecStart=/opt/vms-gateway/.venv/bin/python /opt/vms-gateway/auth_service.py
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/etc/cctv-vms
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

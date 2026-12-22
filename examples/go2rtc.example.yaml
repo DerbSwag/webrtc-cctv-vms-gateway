@@ -1,0 +1,21 @@
+# Sanitized Demo Configuration for go2rtc (RFC 5737 192.0.2.x)
+api:
+  listen: "127.0.0.1:1984"
+
+rtsp:
+  listen: "127.0.0.1:8554"
+
+webrtc:
+  listen: "127.0.0.1:8555"
+
+streams:
+  cam-001-gate-main:
+    - rtsp://demo_user:CHANGE_ME@192.0.2.101:554/Streaming/Channels/101
+  cam-001-gate-sub:
+    - rtsp://demo_user:CHANGE_ME@192.0.2.101:554/Streaming/Channels/102
+  cam-002-parking-main:
+    - rtsp://demo_user:CHANGE_ME@192.0.2.102:554/Streaming/Channels/101
+  cam-002-parking-sub:
+    - rtsp://demo_user:CHANGE_ME@192.0.2.102:554/Streaming/Channels/102
+  cam-003-lobby-sub:
+    - rtsp://demo_user:CHANGE_ME@192.0.2.103:554/Streaming/Channels/102

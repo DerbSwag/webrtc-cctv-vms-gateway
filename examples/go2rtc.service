@@ -1,0 +1,15 @@
+[Unit]
+Description=Demo WebRTC Streaming Gateway (go2rtc)
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/vms-gateway
+ExecStart=/opt/vms-gateway/go2rtc -config /opt/vms-gateway/go2rtc.yaml
+Restart=always
+RestartSec=5
+LimitNOFILE=65535
+
+[Install]
+WantedBy=multi-user.target

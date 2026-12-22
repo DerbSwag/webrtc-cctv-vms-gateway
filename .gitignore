@@ -1,0 +1,10 @@
+.env
+*.pem
+*.key
+*.db
+*.log
+__pycache__/
+.venv/
+go2rtc.yaml
+users.json
+auth-secrets/

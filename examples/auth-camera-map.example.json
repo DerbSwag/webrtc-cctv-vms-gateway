@@ -1,0 +1,21 @@
+{
+  "roles": {
+    "admin": {
+      "description": "Full access to all demo zones",
+      "allowed_zones": ["*"]
+    },
+    "security_operator": {
+      "description": "Perimeter, Gate, and Parking cameras only",
+      "allowed_zones": ["perimeter", "parking"]
+    },
+    "lobby_viewer": {
+      "description": "Public lobby and reception cameras only",
+      "allowed_zones": ["lobby"]
+    }
+  },
+  "zones": {
+    "perimeter": ["cam-001-gate-sub"],
+    "parking": ["cam-002-parking-sub"],
+    "lobby": ["cam-003-lobby-sub"]
+  }
+}
